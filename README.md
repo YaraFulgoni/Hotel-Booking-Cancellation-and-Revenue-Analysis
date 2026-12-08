@@ -79,13 +79,19 @@ The dataset contains historical hotel reservation information, including custome
 | no_of_special_requests | Number of special requests |
 | booking_status | Reservation outcome |
 
-### Dataset Reference
+### Dataset Reference & License
 
-A publicly available dataset with matching characteristics can be found on Kaggle:
+- **Dataset:** Hotel Reservations Classification Dataset
+- **Source:** Kaggle
+- **Publisher:** Ahsan81
+- **Dataset Link:** [Hotel Reservations Classification Dataset](https://www.kaggle.com/datasets/ahsan81/hotel-reservations-classification-dataset)
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
-[Hotel Reservations Classification Dataset](https://www.kaggle.com/datasets/ahsan81/hotel-reservations-classification-dataset)
+The original dataset was modified for analytical purposes, including data cleaning, validation, transformation, feature engineering, customer segmentation, and financial calculations.
 
-Original source attribution and redistribution permissions should be confirmed before distributing the dataset.
+All data transformations, dashboard development, business insights, and strategic recommendations were developed by Yara Werneck Fulgoni.
+
+This project is independently developed and is not endorsed by the original dataset publisher.
 
 ---
 
